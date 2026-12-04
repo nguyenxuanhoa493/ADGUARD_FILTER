@@ -61,3 +61,5 @@ linkcuy.com##button.file-download-btnn
 linkcuy.com##button[onclick*="getintopcs.org"]
 linkcuy.com###histatsC
 linkcuy.com##a[href*="/viewstats/?SID="]
+! tendoku.com
+tendoku.com##[class*="banner"]
