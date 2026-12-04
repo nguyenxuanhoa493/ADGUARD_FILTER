@@ -37,3 +37,27 @@ anonyviet.com##.jeg_back_to_top
 ||googlesyndication.com^$third-party
 ||adsbygoogle.js$script
 anonyviet.com##img[src*="LienHeQuangCao"]
+! vik1ngf1le.online / vikingfile.com
+vik1ngf1le.online,vikingfile.com#%#//scriptlet('abort-current-inline-script', 'Object.defineProperty', 'AtcshAltNm')
+vik1ngf1le.online,vikingfile.com#%#//scriptlet('abort-current-inline-script', 'aclib.runPop')
+vik1ngf1le.online,vikingfile.com#%#//scriptlet('prevent-window-open')
+||rapidadexchange.com^$third-party
+||usrpubtrck.com^$third-party
+/script/suurl5.php?$third-party,domain=vik1ngf1le.online|vikingfile.com
+/ad/visit.php?al=$third-party,domain=vik1ngf1le.online|vikingfile.com
+vik1ngf1le.online,vikingfile.com###dontfoid
+vik1ngf1le.online,vikingfile.com##div[znid]
+vik1ngf1le.online,vikingfile.com##body > a[href*="/ad/visit.php"]
+vik1ngf1le.online,vikingfile.com##div[style*="position: fixed"][style*="z-index: 2147483647"]
+! linkcuy.com
+linkcuy.com#%#//scriptlet('prevent-addEventListener', 'click', 'popup_done')
+linkcuy.com#%#//scriptlet('set-session-storage-item', 'popup_done', '1')
+linkcuy.com#%#//scriptlet('prevent-window-open', '1', 'getintopcs.org')
+||getintopcs.org^$popup,third-party
+||getintopcs.org^$third-party
+||histats.com^$third-party
+linkcuy.com##.ads
+linkcuy.com##button.file-download-btnn
+linkcuy.com##button[onclick*="getintopcs.org"]
+linkcuy.com###histatsC
+linkcuy.com##a[href*="/viewstats/?SID="]
