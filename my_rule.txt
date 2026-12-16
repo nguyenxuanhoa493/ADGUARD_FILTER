@@ -67,3 +67,4 @@ tendoku.com#?#.code-block:has(button.file-download-btnn)
 ! rootz.so
 *$popup,domain=rootz.so
 rootz.so#%#//scriptlet('prevent-window-open')
+||al5sm.com^
