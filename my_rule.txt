@@ -63,7 +63,7 @@ linkcuy.com###histatsC
 linkcuy.com##a[href*="/viewstats/?SID="]
 ! tendoku.com
 tendoku.com##[class*="banner"]
-tendoku.com#?#div:has(> a.download_disini)
+tendoku.com#?#.code-block:has(button.file-download-btnn)
 ! rootz.so
 *$popup,domain=rootz.so
 rootz.so#%#//scriptlet('prevent-window-open')
